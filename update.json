@@ -1,6 +1,6 @@
 {
-  "latest": 38,
-  "name": "1.18.0",
+  "latest": 39,
+  "name": "1.19.0",
   "required": 0,
-  "notes": "First public version."
+  "notes": "New: garage scene, wet floors, tube lights, car paint, and a Reflect brush that makes anything wet and shiny. The Render panel is tidier, and there are new icons."
 }
