@@ -1,6 +1,6 @@
 {
-  "latest": 39,
-  "name": "1.19.0",
+  "latest": 40,
+  "name": "1.20.0",
   "required": 0,
-  "notes": "New: garage scene, wet floors, tube lights, car paint, and a Reflect brush that makes anything wet and shiny. The Render panel is tidier, and there are new icons."
+  "notes": "New: Grey mode in View keeps heavy scenes fast while you work, and renders still show every colour. Free keys now last 3 days and show the time left. Renders can carry a small signature; turn it off in Render."
 }
