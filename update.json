@@ -1,6 +1,6 @@
 {
-  "latest": 40,
-  "name": "1.20.0",
-  "required": 0,
-  "notes": "New: Grey mode in View keeps heavy scenes fast while you work, and renders still show every colour. Free keys now last 3 days and show the time left. Renders can carry a small signature; turn it off in Render."
+  "latest": 41,
+  "name": "1.21.0",
+  "required": 41,
+  "notes": "New: Send feedback in Settings. Report a problem or suggest an idea in a few taps. From now on, updates are needed to keep using the app."
 }

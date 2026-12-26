@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.20.0-00D2FF">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.21.0-00D2FF">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-0B1E3A">
   <img alt="Size" src="https://img.shields.io/badge/size-about%209%20MB-0B1E3A">
   <img alt="License" src="https://img.shields.io/badge/license-proprietary-0B1E3A">
@@ -50,7 +50,9 @@
 - Import and export: **OBJ, STL, glTF / GLB**
 
 ### 🔔 Always up to date
-- The app tells you when a new version is out, and never sends anything about you or your phone
+- The app tells you when a new version is out, and asks you to update before you go on
+- **Send feedback** in Settings: report a problem or suggest an idea. The app never sends anything
+  by itself; you see the text, app version and phone model before you post them
 
 ---
 
