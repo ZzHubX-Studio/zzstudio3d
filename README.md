@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.21.0-00D2FF">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.22.0-00D2FF">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-0B1E3A">
   <img alt="Size" src="https://img.shields.io/badge/size-about%209%20MB-0B1E3A">
   <img alt="License" src="https://img.shields.io/badge/license-proprietary-0B1E3A">
@@ -37,7 +37,7 @@
 - A camera that flies along your own path
 
 ### 🌿 Nature and effects
-- Grass, plants and water drops that you paint onto any surface, and that move with a rigged body
+- Grass, plants, realistic dirt with pebbles, and water drops that you paint onto any surface, and that move with a rigged body
 - Lights, backgrounds, shadows and reflective materials
 
 ### 📸 Rendering
