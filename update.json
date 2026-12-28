@@ -1,6 +1,6 @@
 {
-  "latest": 44,
-  "name": "1.23.0",
-  "required": 44,
-  "notes": "Videos and pictures render several times faster, with the same quality. New: realistic trees, palms and ferns, puddles that flow together, Auto rig with finger bones, and ready-made hand poses. You can also paint much more before the scene is full, and drawing is smoother."
+  "latest": 45,
+  "name": "1.23.1",
+  "required": 45,
+  "notes": "Everything is free now, no key needed: 4K, Ultra Render, videos and the Objects brush are open for everyone. The app is also smaller, and Settings has links to our YouTube channel and GitHub."
 }

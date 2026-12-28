@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.23.0-00D2FF">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.23.1-00D2FF">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-0B1E3A">
-  <img alt="Size" src="https://img.shields.io/badge/size-about%2010%20MB-0B1E3A">
+  <img alt="Size" src="https://img.shields.io/badge/size-about%207%20MB-0B1E3A">
   <img alt="License" src="https://img.shields.io/badge/license-proprietary-0B1E3A">
 </p>
 
@@ -74,8 +74,11 @@
 Get the newest version from the
 [**Releases**](https://github.com/ZzHubX-Studio/zzstudio3d/releases/latest) page of this repository.
 
-Sculpting, colours, saving and renders up to 2K are free. 4K, Ultra Render, videos and the Objects
-brush open for 3 days with a free key from a page with ads.
+Everything in the app is free, with no key and no ads.
+
+If you like it, please give this project a ⭐ at the top of this page. It helps other people find it.
+
+Videos and news: [ZzHubX on YouTube](https://www.youtube.com/@ZzHubX)
 
 > Download ZzStudio 3D only from this page. Copies from other places may be changed or unsafe.
 
