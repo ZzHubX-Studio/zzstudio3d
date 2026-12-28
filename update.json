@@ -1,6 +1,6 @@
 {
-  "latest": 42,
-  "name": "1.22.0",
-  "required": 42,
-  "notes": "New: the Dirt brush. Paint realistic soil with real 3D pebbles on any surface. Also new: Subdivide, for smoother models, and lighter drawing on phones that struggle."
+  "latest": 44,
+  "name": "1.23.0",
+  "required": 44,
+  "notes": "Videos and pictures render several times faster, with the same quality. New: realistic trees, palms and ferns, puddles that flow together, Auto rig with finger bones, and ready-made hand poses. You can also paint much more before the scene is full, and drawing is smoother."
 }

@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.22.0-00D2FF">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.23.0-00D2FF">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-0B1E3A">
-  <img alt="Size" src="https://img.shields.io/badge/size-about%209%20MB-0B1E3A">
+  <img alt="Size" src="https://img.shields.io/badge/size-about%2010%20MB-0B1E3A">
   <img alt="License" src="https://img.shields.io/badge/license-proprietary-0B1E3A">
 </p>
 
@@ -33,16 +33,18 @@
 
 ### 🦴 Rigging and animation
 - Skeletons with IK, joint limits and smooth skin weights
+- **Auto rig**: bones for a whole character in one tap, down to the fingers, with ready-made hand poses
 - Timeline with keys and easing curves
 - A camera that flies along your own path
 
 ### 🌿 Nature and effects
-- Grass, plants, realistic dirt with pebbles, and water drops that you paint onto any surface, and that move with a rigged body
+- Grass, realistic trees, palms and ferns, dirt with pebbles, puddles and water drops that you paint onto any surface, and that move with a rigged body
 - Lights, backgrounds, shadows and reflective materials
 
 ### 📸 Rendering
 - Final renders up to **4K**, plus **Ultra Render**
 - **Turntable**: a 360° video of your model
+- Fast video rendering
 - Render without saving the picture, to check how it looks
 
 ### 📁 Files
@@ -85,3 +87,5 @@ Copyright © 2026 **ZzHubX-Studio**. All rights reserved.
 
 ZzStudio 3D is proprietary software. See [LICENSE](LICENSE) for the terms.
 Everything you make with ZzStudio 3D belongs to you.
+
+Leaf, bark and other surface pictures come from [Poly Haven](https://polyhaven.com) (CC0).
